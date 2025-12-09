@@ -1,0 +1,6 @@
+Laporan Health Check 
+Tanggal : 08/12/2025 
+Tanggal : 09/12/2025 
+chkdsk : error found! (use /F to fix) 
+tasklist /FI "MEMUSAGE gt 100000" :1) Name : MsMpEng.exe, PID : 4232, Session Name : Services, Session# : 0, Mem Usage : 206.284k 2) Name : explorer.exe, PID : 12076, Session Name : Console, Session# : 0, Mem Usage : 352.996 K  3) Name : obs64.exe, PID : 12040, Session Name : Console, Session# : 2, Mem Usage : 259.372 K 
+Note : Mohon maaf pak, saya hanya melakukan healthcheck satu kali,karena sebenarnya saya sudah melakukan 4x di VB, tapi ketika tadi malam mau up ke git, VB saya tiba-tiba error, dan sekarang tidak bisa diakses, jadi saya terpaksa membuat ulang dari awal. 

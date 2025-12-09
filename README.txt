@@ -1,0 +1,1 @@
+Note : Mohon maaf pak, saya hanya bisa melakukan healthcheck sekali, sebenarnya sudah 4x di VB, tapi tadi malam ketika saya akan up ke git, tiba tiba VB saya Blue screen dan tidak bisa diperbaiki, jadi saya terpaksa membuat ulang dari awal 

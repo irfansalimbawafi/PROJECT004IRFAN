@@ -1,0 +1,63 @@
+
+Host Name:                 DESKTOP-VHDQ0N9
+OS Name:                   Microsoft Windows 11 Home Single Language
+OS Version:                10.0.22631 N/A Build 22631
+OS Manufacturer:           Microsoft Corporation
+OS Configuration:          Standalone Workstation
+OS Build Type:             Multiprocessor Free
+Registered Owner:          INDAWATI
+Registered Organization:   
+Product ID:                00327-36317-90519-AAOEM
+Original Install Date:     08/07/2025, 05:55:29
+System Boot Time:          08/12/2025, 14:30:30
+System Manufacturer:       Acer
+System Model:              Aspire A514-54
+System Type:               x64-based PC
+Processor(s):              1 Processor(s) Installed.
+                           [01]: Intel64 Family 6 Model 140 Stepping 1 GenuineIntel ~2995 Mhz
+BIOS Version:              Insyde Corp. V1.26, 14/03/2022
+Windows Directory:         C:\Windows
+System Directory:          C:\Windows\system32
+Boot Device:               \Device\HarddiskVolume1
+System Locale:             en-us;English (United States)
+Input Locale:              en-us;English (United States)
+Time Zone:                 (UTC+07:00) Bangkok, Hanoi, Jakarta
+Total Physical Memory:     7.971 MB
+Available Physical Memory: 3.645 MB
+Virtual Memory: Max Size:  10.147 MB
+Virtual Memory: Available: 5.265 MB
+Virtual Memory: In Use:    4.882 MB
+Page File Location(s):     C:\pagefile.sys
+Domain:                    WORKGROUP
+Logon Server:              \\DESKTOP-VHDQ0N9
+Hotfix(s):                 5 Hotfix(s) Installed.
+                           [01]: KB5066133
+                           [02]: KB5027397
+                           [03]: KB5068865
+                           [04]: KB5064743
+                           [05]: KB5068070
+Network Card(s):           3 NIC(s) Installed.
+                           [01]: Realtek PCIe GbE Family Controller
+                                 Connection Name: Ethernet
+                                 Status:          Media disconnected
+                           [02]: MediaTek Wi-Fi 6 MT7921 Wireless LAN Card
+                                 Connection Name: Wi-Fi
+                                 DHCP Enabled:    Yes
+                                 DHCP Server:     10.142.28.249
+                                 IP address(es)
+                                 [01]: 10.142.28.238
+                                 [02]: fe80::8025:245:b662:34b
+                                 [03]: 2404:c0:481a:3e1b:9d86:c670:46ca:40c5
+                                 [04]: 2404:c0:481a:3e1b:71e0:e9b3:ef2:da83
+                                 [05]: 2400:9800:c20:23b8:71e0:e9b3:ef2:da83
+                                 [06]: 2400:9800:c20:23b8:1443:204d:57c8:673e
+                           [03]: VirtualBox Host-Only Ethernet Adapter
+                                 Connection Name: Ethernet 2
+                                 DHCP Enabled:    No
+                                 IP address(es)
+                                 [01]: 192.168.56.1
+                                 [02]: fe80::9aea:cccb:14f1:9e29
+Hyper-V Requirements:      VM Monitor Mode Extensions: Yes
+                           Virtualization Enabled In Firmware: Yes
+                           Second Level Address Translation: Yes
+                           Data Execution Prevention Available: Yes

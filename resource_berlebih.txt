@@ -1,0 +1,12 @@
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+MsMpEng.exe                   4232 Services                   0    205.300 K
+explorer.exe                  9956 Console                    3    337.344 K
+SearchHost.exe                4492 Console                    3    123.032 K
+StartMenuExperienceHost.e    13084 Console                    3    104.948 K
+OneDrive.exe                   416 Console                    3    120.812 K
+Notion.exe                   10904 Console                    3    130.192 K
+Notion.exe                    1356 Console                    3    120.292 K
+Copilot.exe                    380 Console                    3    170.192 K
+msedge.exe                    6136 Console                    3    140.960 K
